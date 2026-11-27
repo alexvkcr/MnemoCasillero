@@ -39,7 +39,8 @@
     "group": "single",
     "number": "5",
     "word": "Hilo",
-    "description": "Aguja con hilo."
+    "description": "Aguja con hilo.",
+    "image": "images/single-5.webp"
   },
   {
     "id": "single-6",
@@ -74,7 +75,8 @@
     "group": "main",
     "number": "00",
     "word": "Hierro",
-    "description": "Herradura de hierro."
+    "description": "Herradura de hierro.",
+    "image": "images/main-00.webp"
   },
   {
     "id": "main-01",
@@ -116,7 +118,8 @@
     "group": "main",
     "number": "06",
     "word": "Risa",
-    "description": "Dentadura de juguete a cuerda que se mueve dando mordiscos."
+    "description": "Dentadura de juguete a cuerda que se mueve dando mordiscos.",
+    "image": "images/main-06.webp"
   },
   {
     "id": "main-07",
@@ -172,7 +175,8 @@
     "group": "main",
     "number": "14",
     "word": "Taco",
-    "description": "Taco de billar."
+    "description": "Taco de billar.",
+    "image": "images/main-14.webp"
   },
   {
     "id": "main-15",
@@ -662,7 +666,8 @@
     "group": "main",
     "number": "84",
     "word": "Choco",
-    "description": "Tableta de chocolate."
+    "description": "Tableta de chocolate.",
+    "image": "images/main-84.webp"
   },
   {
     "id": "main-85",
