@@ -13,3 +13,7 @@ HTML, CSS y JavaScript nativos, sin compilación. Ejecutar npm start (requiere P
 En Settings → Pages → Build and deployment → Source, elegir GitHub Actions. Ejecutar Deploy MnemoCasillero desde Actions si el primer despliegue ocurrió antes de habilitar Pages. Las imágenes son opcionales. No hay imágenes iniciales; la descripción aparece al revelar. La casilla 71 conserva la reconstrucción provisional «Fotografía enmarcada».
 
 La numeración 0–9 no contiene el 10: este pertenece al grupo 00–100. Los IDs son single-0 ... single-9 y main-00 ... main-100; no confundir 0 y 00. No modificar IDs para cambiar imágenes.
+
+## Repasar casillero
+
+La sección Repasar casillero muestra las 111 entradas por orden numérico y separadas por grupo. Cada ficha cerrada contiene solo palabra y miniatura (si existe); al abrirla se muestra número, descripción e imagen ampliada. Cambiar entre práctica y repaso conserva la ronda activa. Las imágenes usan fondo negro puro, excepto cuando el contexto sea parte de la visualización; los objetos oscuros necesitan contraste en su contorno.
