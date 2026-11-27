@@ -14,10 +14,12 @@ export function renderReview(container,entries){
   body.append(number,description);
   if(entry.image){
    const src=new URL(entry.image,document.baseURI).href;
-   const mini=el('img','review-mini');mini.alt='';mini.loading='lazy';mini.decoding='async';mini.hidden=true;
-   mini.addEventListener('load',()=>{mini.hidden=false;placeholder.hidden=true});
-   mini.addEventListener('error',()=>{mini.hidden=true;placeholder.hidden=false});
-   mini.src=src;thumb.append(mini);
+   const mini=el('img','review-mini');mini.alt='';mini.loading='lazy';mini.decoding='async';mini.width=72;mini.height=72;
+   // Keep a real layout box before loading; display:none prevents lazy images from loading.
+   mini.dataset.loaded='false';
+   mini.addEventListener('load',()=>{mini.dataset.loaded='true';placeholder.hidden=true});
+   mini.addEventListener('error',()=>{mini.dataset.loaded='false';mini.hidden=true;placeholder.hidden=false});
+   thumb.append(mini);mini.src=src;
    const full=el('img','review-full');full.alt='Visualización de '+entry.word;full.decoding='async';full.hidden=true;
    const status=el('p','review-status','No se ha podido cargar la imagen.');status.hidden=true;
    full.addEventListener('load',()=>{full.hidden=false;status.hidden=true});full.addEventListener('error',()=>{full.hidden=true;status.hidden=false});

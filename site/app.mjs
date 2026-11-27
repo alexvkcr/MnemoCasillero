@@ -1,5 +1,5 @@
 import {validateCatalog,selectEntries,newRound} from './engine.mjs';
-import {renderReview} from './review.mjs';
+import {renderReview} from './review.mjs?v=2';
 const $=id=>document.getElementById(id);
 const ui={number:$('number'),word:$('word'),description:$('description'),panel:$('revealPanel'),image:$('image'),status:$('imageStatus'),reveal:$('reveal'),next:$('next'),error:$('error')};
 let entries=[],mode='all',deck=[],index=0,revealed=false,current=null,revision=0;
@@ -19,4 +19,4 @@ function showView(review){$('practiceView').hidden=review;$('reviewView').hidden
 $('practiceTab').addEventListener('click',()=>showView(false));$('reviewTab').addEventListener('click',()=>showView(true));
 reviewModes.forEach(r=>{r.checked=r.value==='all';r.disabled=true;r.addEventListener('change',()=>{if(r.checked){reviewMode=r.value;updateReview()}})});
 $('reviewTab').disabled=true;
-try{const response=await fetch('./catalog.json');if(!response.ok)throw Error('HTTP '+response.status);entries=validateCatalog(await response.json());reset('all');radios.forEach(r=>{r.disabled=false;r.checked=r.value==='all'});ui.next.disabled=false;ui.reveal.disabled=false;$('reviewTab').disabled=false;reviewModes.forEach(r=>r.disabled=false)}catch(error){ui.word.textContent='No se pudo cargar el casillero';ui.error.textContent=error.message;ui.error.hidden=false}
+try{const response=await fetch('./catalog.json',{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);entries=validateCatalog(await response.json());reset('all');radios.forEach(r=>{r.disabled=false;r.checked=r.value==='all'});ui.next.disabled=false;ui.reveal.disabled=false;$('reviewTab').disabled=false;reviewModes.forEach(r=>r.disabled=false)}catch(error){ui.word.textContent='No se pudo cargar el casillero';ui.error.textContent=error.message;ui.error.hidden=false}
