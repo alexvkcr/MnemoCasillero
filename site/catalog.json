@@ -1,0 +1,779 @@
+[
+  {
+    "id": "single-0",
+    "group": "single",
+    "number": "0",
+    "word": "Aro",
+    "description": "Hula hoop."
+  },
+  {
+    "id": "single-1",
+    "group": "single",
+    "number": "1",
+    "word": "Tea",
+    "description": "Antorcha encendida."
+  },
+  {
+    "id": "single-2",
+    "group": "single",
+    "number": "2",
+    "word": "Heno",
+    "description": "Paca cilíndrica de heno amarillo."
+  },
+  {
+    "id": "single-3",
+    "group": "single",
+    "number": "3",
+    "word": "Humo",
+    "description": "Máquina de humo."
+  },
+  {
+    "id": "single-4",
+    "group": "single",
+    "number": "4",
+    "word": "Oca",
+    "description": "Oca blanca con pico naranja."
+  },
+  {
+    "id": "single-5",
+    "group": "single",
+    "number": "5",
+    "word": "Hilo",
+    "description": "Aguja con hilo."
+  },
+  {
+    "id": "single-6",
+    "group": "single",
+    "number": "6",
+    "word": "Oso",
+    "description": "Oso pardo."
+  },
+  {
+    "id": "single-7",
+    "group": "single",
+    "number": "7",
+    "word": "Ufo",
+    "description": "Platillo volante con alienígena."
+  },
+  {
+    "id": "single-8",
+    "group": "single",
+    "number": "8",
+    "word": "Hacha",
+    "description": "Hacha con mango de madera."
+  },
+  {
+    "id": "single-9",
+    "group": "single",
+    "number": "9",
+    "word": "Oboe",
+    "description": "Oboe metálico."
+  },
+  {
+    "id": "main-00",
+    "group": "main",
+    "number": "00",
+    "word": "Hierro",
+    "description": "Herradura de hierro."
+  },
+  {
+    "id": "main-01",
+    "group": "main",
+    "number": "01",
+    "word": "Rata",
+    "description": "Rata gris con rabo largo."
+  },
+  {
+    "id": "main-02",
+    "group": "main",
+    "number": "02",
+    "word": "Reno",
+    "description": "Reno con astas dendriformes."
+  },
+  {
+    "id": "main-03",
+    "group": "main",
+    "number": "03",
+    "word": "Remo",
+    "description": "Remo de madera."
+  },
+  {
+    "id": "main-04",
+    "group": "main",
+    "number": "04",
+    "word": "Roca",
+    "description": "Una roca."
+  },
+  {
+    "id": "main-05",
+    "group": "main",
+    "number": "05",
+    "word": "Raíl",
+    "description": "Raíl de tren."
+  },
+  {
+    "id": "main-06",
+    "group": "main",
+    "number": "06",
+    "word": "Risa",
+    "description": "Dentadura de juguete a cuerda que se mueve dando mordiscos."
+  },
+  {
+    "id": "main-07",
+    "group": "main",
+    "number": "07",
+    "word": "Rifa",
+    "description": "Bombo de bingo."
+  },
+  {
+    "id": "main-08",
+    "group": "main",
+    "number": "08",
+    "word": "Racha",
+    "description": "Ruleta."
+  },
+  {
+    "id": "main-09",
+    "group": "main",
+    "number": "09",
+    "word": "Robot",
+    "description": "Robot metálico."
+  },
+  {
+    "id": "main-10",
+    "group": "main",
+    "number": "10",
+    "word": "Toro",
+    "description": "Toro negro."
+  },
+  {
+    "id": "main-11",
+    "group": "main",
+    "number": "11",
+    "word": "Teta",
+    "description": "Teta redonda."
+  },
+  {
+    "id": "main-12",
+    "group": "main",
+    "number": "12",
+    "word": "Tina",
+    "description": "Bañera blanca."
+  },
+  {
+    "id": "main-13",
+    "group": "main",
+    "number": "13",
+    "word": "Átomo",
+    "description": "Núcleo con partículas girando alrededor."
+  },
+  {
+    "id": "main-14",
+    "group": "main",
+    "number": "14",
+    "word": "Taco",
+    "description": "Taco de billar."
+  },
+  {
+    "id": "main-15",
+    "group": "main",
+    "number": "15",
+    "word": "Tela",
+    "description": "Rulo de tela."
+  },
+  {
+    "id": "main-16",
+    "group": "main",
+    "number": "16",
+    "word": "Tos",
+    "description": "Persona tosiendo."
+  },
+  {
+    "id": "main-17",
+    "group": "main",
+    "number": "17",
+    "word": "Tufo",
+    "description": "Humo verde pestoso."
+  },
+  {
+    "id": "main-18",
+    "group": "main",
+    "number": "18",
+    "word": "Techo",
+    "description": "Lámpara del salón."
+  },
+  {
+    "id": "main-19",
+    "group": "main",
+    "number": "19",
+    "word": "Tubo",
+    "description": "Tubo de PVC o manguera."
+  },
+  {
+    "id": "main-20",
+    "group": "main",
+    "number": "20",
+    "word": "Noria",
+    "description": "Noria en movimiento."
+  },
+  {
+    "id": "main-21",
+    "group": "main",
+    "number": "21",
+    "word": "Nata",
+    "description": "Nata montada."
+  },
+  {
+    "id": "main-22",
+    "group": "main",
+    "number": "22",
+    "word": "Neón",
+    "description": "Controlador aéreo con un neón en la mano, orientando aviones."
+  },
+  {
+    "id": "main-23",
+    "group": "main",
+    "number": "23",
+    "word": "Nemo",
+    "description": "Capitán de barco con sombrero y catalejo."
+  },
+  {
+    "id": "main-24",
+    "group": "main",
+    "number": "24",
+    "word": "Inca",
+    "description": "Inca narizón con gran tocado de plumas y túnica roja."
+  },
+  {
+    "id": "main-25",
+    "group": "main",
+    "number": "25",
+    "word": "Nilo",
+    "description": "Estoy en un barco navegando por el Nilo, con montañas a la izquierda y unos árboles a la derecha, detrás de los cuales el río gira a la derecha."
+  },
+  {
+    "id": "main-26",
+    "group": "main",
+    "number": "26",
+    "word": "Anís",
+    "description": "Anisetes."
+  },
+  {
+    "id": "main-27",
+    "group": "main",
+    "number": "27",
+    "word": "Nife",
+    "description": "Volcán."
+  },
+  {
+    "id": "main-28",
+    "group": "main",
+    "number": "28",
+    "word": "Nicho",
+    "description": "Nicho funerario en una pared, con flores y una abertura por la que pueden entrar y salir cosas."
+  },
+  {
+    "id": "main-29",
+    "group": "main",
+    "number": "29",
+    "word": "Nube",
+    "description": "Nube pomposa."
+  },
+  {
+    "id": "main-30",
+    "group": "main",
+    "number": "30",
+    "word": "Mar",
+    "description": "Playa."
+  },
+  {
+    "id": "main-31",
+    "group": "main",
+    "number": "31",
+    "word": "Moto",
+    "description": "Moto de motocross."
+  },
+  {
+    "id": "main-32",
+    "group": "main",
+    "number": "32",
+    "word": "Mono",
+    "description": "Gorila o chimpancé."
+  },
+  {
+    "id": "main-33",
+    "group": "main",
+    "number": "33",
+    "word": "Momia",
+    "description": "Persona envuelta en vendas o sarcófago."
+  },
+  {
+    "id": "main-34",
+    "group": "main",
+    "number": "34",
+    "word": "Hamaca",
+    "description": "Hamaca de casa o entre árboles."
+  },
+  {
+    "id": "main-35",
+    "group": "main",
+    "number": "35",
+    "word": "Mula",
+    "description": "Mula gris."
+  },
+  {
+    "id": "main-36",
+    "group": "main",
+    "number": "36",
+    "word": "Mesa",
+    "description": "Mesa típica de cuatro patas."
+  },
+  {
+    "id": "main-37",
+    "group": "main",
+    "number": "37",
+    "word": "Mafia",
+    "description": "Mafioso con sombrero, corbata y gabardina."
+  },
+  {
+    "id": "main-38",
+    "group": "main",
+    "number": "38",
+    "word": "Mecha",
+    "description": "Petardo con mecha."
+  },
+  {
+    "id": "main-39",
+    "group": "main",
+    "number": "39",
+    "word": "Ameba",
+    "description": "Ameba grande y viscosa."
+  },
+  {
+    "id": "main-40",
+    "group": "main",
+    "number": "40",
+    "word": "Coro",
+    "description": "Coro cantando música gregoriana."
+  },
+  {
+    "id": "main-41",
+    "group": "main",
+    "number": "41",
+    "word": "Cohete",
+    "description": "Cohete espacial."
+  },
+  {
+    "id": "main-42",
+    "group": "main",
+    "number": "42",
+    "word": "Cono",
+    "description": "Cono naranja."
+  },
+  {
+    "id": "main-43",
+    "group": "main",
+    "number": "43",
+    "word": "Cama",
+    "description": "Mi cama de barrotes blancos."
+  },
+  {
+    "id": "main-44",
+    "group": "main",
+    "number": "44",
+    "word": "Coco",
+    "description": "Coco marrón con pelos."
+  },
+  {
+    "id": "main-45",
+    "group": "main",
+    "number": "45",
+    "word": "Cal",
+    "description": "Lavadora con el tambor cubierto de incrustaciones blancas de cal, como en los anuncios de Calgon."
+  },
+  {
+    "id": "main-46",
+    "group": "main",
+    "number": "46",
+    "word": "Casa",
+    "description": "Mi casa."
+  },
+  {
+    "id": "main-47",
+    "group": "main",
+    "number": "47",
+    "word": "Café",
+    "description": "Cafetera italiana."
+  },
+  {
+    "id": "main-48",
+    "group": "main",
+    "number": "48",
+    "word": "Coche",
+    "description": "Mi Kia Stonic gris con techo amarillo."
+  },
+  {
+    "id": "main-49",
+    "group": "main",
+    "number": "49",
+    "word": "Cubo",
+    "description": "Cubo metálico gris con asa gris."
+  },
+  {
+    "id": "main-50",
+    "group": "main",
+    "number": "50",
+    "word": "Loro",
+    "description": "Loro colorido."
+  },
+  {
+    "id": "main-51",
+    "group": "main",
+    "number": "51",
+    "word": "Lata",
+    "description": "Lata de sardinas."
+  },
+  {
+    "id": "main-52",
+    "group": "main",
+    "number": "52",
+    "word": "Luna",
+    "description": "Luna menguante o creciente."
+  },
+  {
+    "id": "main-53",
+    "group": "main",
+    "number": "53",
+    "word": "Lima",
+    "description": "Lima con mango."
+  },
+  {
+    "id": "main-54",
+    "group": "main",
+    "number": "54",
+    "word": "Loco",
+    "description": "Persona con camisa de fuerza."
+  },
+  {
+    "id": "main-55",
+    "group": "main",
+    "number": "55",
+    "word": "Alioli",
+    "description": "Mortero a rebosar de alioli oloroso con ajos."
+  },
+  {
+    "id": "main-56",
+    "group": "main",
+    "number": "56",
+    "word": "Loza",
+    "description": "Váter de porcelana suspendido de la pared."
+  },
+  {
+    "id": "main-57",
+    "group": "main",
+    "number": "57",
+    "word": "Alfa",
+    "description": "Piraña."
+  },
+  {
+    "id": "main-58",
+    "group": "main",
+    "number": "58",
+    "word": "Elche",
+    "description": "Dama de Elche con ensaimadas y traje valenciano."
+  },
+  {
+    "id": "main-59",
+    "group": "main",
+    "number": "59",
+    "word": "Lobo",
+    "description": "Lobo gris."
+  },
+  {
+    "id": "main-60",
+    "group": "main",
+    "number": "60",
+    "word": "Sor",
+    "description": "Monja con hábito."
+  },
+  {
+    "id": "main-61",
+    "group": "main",
+    "number": "61",
+    "word": "Seta",
+    "description": "Seta típica."
+  },
+  {
+    "id": "main-62",
+    "group": "main",
+    "number": "62",
+    "word": "Sena",
+    "description": "Mi mastina."
+  },
+  {
+    "id": "main-63",
+    "group": "main",
+    "number": "63",
+    "word": "Asma",
+    "description": "Inhalador Ventolín."
+  },
+  {
+    "id": "main-64",
+    "group": "main",
+    "number": "64",
+    "word": "Saco",
+    "description": "Saco de cemento."
+  },
+  {
+    "id": "main-65",
+    "group": "main",
+    "number": "65",
+    "word": "Sol",
+    "description": "Sol irradiante."
+  },
+  {
+    "id": "main-66",
+    "group": "main",
+    "number": "66",
+    "word": "Sisí",
+    "description": "Tendedero."
+  },
+  {
+    "id": "main-67",
+    "group": "main",
+    "number": "67",
+    "word": "Sofá",
+    "description": "Mi sofá."
+  },
+  {
+    "id": "main-68",
+    "group": "main",
+    "number": "68",
+    "word": "Sacho",
+    "description": "Herramienta de jardín."
+  },
+  {
+    "id": "main-69",
+    "group": "main",
+    "number": "69",
+    "word": "Sebo",
+    "description": "Manteca en forma de prisma rectangular."
+  },
+  {
+    "id": "main-70",
+    "group": "main",
+    "number": "70",
+    "word": "Faro",
+    "description": "Faro iluminado en una torre alta."
+  },
+  {
+    "id": "main-71",
+    "group": "main",
+    "number": "71",
+    "word": "Foto",
+    "description": "Fotografía enmarcada."
+  },
+  {
+    "id": "main-72",
+    "group": "main",
+    "number": "72",
+    "word": "Faena",
+    "description": "Plancha de ropa."
+  },
+  {
+    "id": "main-73",
+    "group": "main",
+    "number": "73",
+    "word": "Fama",
+    "description": "Michael Jackson."
+  },
+  {
+    "id": "main-74",
+    "group": "main",
+    "number": "74",
+    "word": "Foca",
+    "description": "Una foca."
+  },
+  {
+    "id": "main-75",
+    "group": "main",
+    "number": "75",
+    "word": "Falo",
+    "description": "Consolador, flechipolla."
+  },
+  {
+    "id": "main-76",
+    "group": "main",
+    "number": "76",
+    "word": "Foso",
+    "description": "Cocodrilo."
+  },
+  {
+    "id": "main-77",
+    "group": "main",
+    "number": "77",
+    "word": "Fofó",
+    "description": "Payaso con cara pintada, nariz roja, peluca roja y sonrisa pintada."
+  },
+  {
+    "id": "main-78",
+    "group": "main",
+    "number": "78",
+    "word": "Ficha",
+    "description": "Ficha de póker."
+  },
+  {
+    "id": "main-79",
+    "group": "main",
+    "number": "79",
+    "word": "Efebo",
+    "description": "Angelito."
+  },
+  {
+    "id": "main-80",
+    "group": "main",
+    "number": "80",
+    "word": "Hachero",
+    "description": "Candelero."
+  },
+  {
+    "id": "main-81",
+    "group": "main",
+    "number": "81",
+    "word": "Chute",
+    "description": "Jeringuilla."
+  },
+  {
+    "id": "main-82",
+    "group": "main",
+    "number": "82",
+    "word": "Chino",
+    "description": "Chino con sombrero y bigote."
+  },
+  {
+    "id": "main-83",
+    "group": "main",
+    "number": "83",
+    "word": "Chama",
+    "description": "Mantero vendiendo."
+  },
+  {
+    "id": "main-84",
+    "group": "main",
+    "number": "84",
+    "word": "Choco",
+    "description": "Tableta de chocolate."
+  },
+  {
+    "id": "main-85",
+    "group": "main",
+    "number": "85",
+    "word": "Chal",
+    "description": "Chal verde claro con flecos."
+  },
+  {
+    "id": "main-86",
+    "group": "main",
+    "number": "86",
+    "word": "Chas",
+    "description": "Látigo."
+  },
+  {
+    "id": "main-87",
+    "group": "main",
+    "number": "87",
+    "word": "Chufa",
+    "description": "Tubérculo de chufa enganchado a la planta."
+  },
+  {
+    "id": "main-88",
+    "group": "main",
+    "number": "88",
+    "word": "Chacha",
+    "description": "Mujer con traje corto y plumero."
+  },
+  {
+    "id": "main-89",
+    "group": "main",
+    "number": "89",
+    "word": "Chivo",
+    "description": "Cabra bebé."
+  },
+  {
+    "id": "main-90",
+    "group": "main",
+    "number": "90",
+    "word": "Bar",
+    "description": "Barra del bar de Campo Real."
+  },
+  {
+    "id": "main-91",
+    "group": "main",
+    "number": "91",
+    "word": "Bota",
+    "description": "Bota alta de vestir."
+  },
+  {
+    "id": "main-92",
+    "group": "main",
+    "number": "92",
+    "word": "Vino",
+    "description": "Copa de vino."
+  },
+  {
+    "id": "main-93",
+    "group": "main",
+    "number": "93",
+    "word": "Boom",
+    "description": "Detonador de palanca."
+  },
+  {
+    "id": "main-94",
+    "group": "main",
+    "number": "94",
+    "word": "Vaca",
+    "description": "Vaca blanca con manchas negras."
+  },
+  {
+    "id": "main-95",
+    "group": "main",
+    "number": "95",
+    "word": "Vela",
+    "description": "Vela tubular encendida."
+  },
+  {
+    "id": "main-96",
+    "group": "main",
+    "number": "96",
+    "word": "Vaso",
+    "description": "Vaso de Ikea."
+  },
+  {
+    "id": "main-97",
+    "group": "main",
+    "number": "97",
+    "word": "Bofia",
+    "description": "Guardia civil."
+  },
+  {
+    "id": "main-98",
+    "group": "main",
+    "number": "98",
+    "word": "Bache",
+    "description": "Badén."
+  },
+  {
+    "id": "main-99",
+    "group": "main",
+    "number": "99",
+    "word": "Bebé",
+    "description": "Carrito con bebé."
+  },
+  {
+    "id": "main-100",
+    "group": "main",
+    "number": "100",
+    "word": "Torre",
+    "description": "Torre Eiffel."
+  }
+]
