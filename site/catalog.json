@@ -421,7 +421,8 @@
     "group": "main",
     "number": "49",
     "word": "Cubo",
-    "description": "Cubo metálico gris con asa gris."
+    "description": "Cubo metálico gris con asa gris.",
+    "image": "images/main-49.webp"
   },
   {
     "id": "main-50",
