@@ -18,7 +18,8 @@
     "group": "single",
     "number": "2",
     "word": "Heno",
-    "description": "Paca cilíndrica de heno amarillo."
+    "description": "Paca cilíndrica de heno amarillo.",
+    "image": "images/single-2.webp"
   },
   {
     "id": "single-3",
