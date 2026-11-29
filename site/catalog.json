@@ -408,7 +408,8 @@
     "group": "main",
     "number": "47",
     "word": "Café",
-    "description": "Cafetera italiana."
+    "description": "Cafetera italiana.",
+    "image": "images/main-47.webp"
   },
   {
     "id": "main-48",
