@@ -12,7 +12,8 @@
     "group": "single",
     "number": "1",
     "word": "Tea",
-    "description": "Antorcha encendida."
+    "description": "Antorcha encendida.",
+    "image": "images/single-1.webp"
   },
   {
     "id": "single-2",
