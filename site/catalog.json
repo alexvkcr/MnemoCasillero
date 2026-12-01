@@ -60,7 +60,8 @@
     "group": "single",
     "number": "7",
     "word": "Ufo",
-    "description": "Platillo volante con alienígena."
+    "description": "Platillo volante con alienígena.",
+    "image": "images/single-7.webp"
   },
   {
     "id": "single-8",
