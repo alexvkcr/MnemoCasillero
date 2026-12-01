@@ -28,7 +28,8 @@
     "group": "single",
     "number": "3",
     "word": "Humo",
-    "description": "Máquina de humo."
+    "description": "Máquina de humo.",
+    "image": "images/single-3.webp"
   },
   {
     "id": "single-4",
