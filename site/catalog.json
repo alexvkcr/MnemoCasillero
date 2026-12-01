@@ -51,7 +51,8 @@
     "group": "single",
     "number": "6",
     "word": "Oso",
-    "description": "Oso pardo."
+    "description": "Oso pardo.",
+    "image": "images/single-6.webp"
   },
   {
     "id": "single-7",
