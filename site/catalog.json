@@ -35,7 +35,8 @@
     "group": "single",
     "number": "4",
     "word": "Oca",
-    "description": "Oca blanca con pico naranja."
+    "description": "Oca blanca con pico naranja.",
+    "image": "images/single-4.webp"
   },
   {
     "id": "single-5",
