@@ -68,7 +68,8 @@
     "group": "single",
     "number": "8",
     "word": "Hacha",
-    "description": "Hacha con mango de madera."
+    "description": "Hacha con mango de madera.",
+    "image": "images/single-8.webp"
   },
   {
     "id": "single-9",
