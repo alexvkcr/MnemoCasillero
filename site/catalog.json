@@ -92,7 +92,8 @@
     "group": "main",
     "number": "01",
     "word": "Rata",
-    "description": "Rata gris con rabo largo."
+    "description": "Rata gris con rabo largo.",
+    "image": "images/main-01.webp"
   },
   {
     "id": "main-02",
