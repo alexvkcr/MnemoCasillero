@@ -116,7 +116,8 @@
     "group": "main",
     "number": "04",
     "word": "Roca",
-    "description": "Una roca."
+    "description": "Una roca.",
+    "image": "images/main-04.webp"
   },
   {
     "id": "main-05",
