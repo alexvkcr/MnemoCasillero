@@ -76,7 +76,8 @@
     "group": "single",
     "number": "9",
     "word": "Oboe",
-    "description": "Oboe metálico."
+    "description": "Oboe metálico.",
+    "image": "images/single-9.webp"
   },
   {
     "id": "main-00",
