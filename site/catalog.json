@@ -140,7 +140,8 @@
     "group": "main",
     "number": "07",
     "word": "Rifa",
-    "description": "Bombo de bingo."
+    "description": "Bombo de bingo.",
+    "image": "images/main-07.webp"
   },
   {
     "id": "main-08",
