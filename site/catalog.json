@@ -100,7 +100,8 @@
     "group": "main",
     "number": "02",
     "word": "Reno",
-    "description": "Reno con astas dendriformes."
+    "description": "Reno con astas dendriformes.",
+    "image": "images/main-02.webp"
   },
   {
     "id": "main-03",
