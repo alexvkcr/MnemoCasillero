@@ -108,7 +108,8 @@
     "group": "main",
     "number": "03",
     "word": "Remo",
-    "description": "Remo de madera."
+    "description": "Remo de madera.",
+    "image": "images/main-03.webp"
   },
   {
     "id": "main-04",
