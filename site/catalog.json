@@ -124,7 +124,8 @@
     "group": "main",
     "number": "05",
     "word": "Raíl",
-    "description": "Raíl de tren."
+    "description": "Raíl de tren.",
+    "image": "images/main-05.webp"
   },
   {
     "id": "main-06",
