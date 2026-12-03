@@ -164,7 +164,8 @@
     "group": "main",
     "number": "10",
     "word": "Toro",
-    "description": "Toro negro."
+    "description": "Toro negro.",
+    "image": "images/main-10.webp"
   },
   {
     "id": "main-11",
