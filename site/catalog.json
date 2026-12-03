@@ -156,7 +156,8 @@
     "group": "main",
     "number": "09",
     "word": "Robot",
-    "description": "Robot metálico."
+    "description": "Robot metálico.",
+    "image": "images/main-09.webp"
   },
   {
     "id": "main-10",
