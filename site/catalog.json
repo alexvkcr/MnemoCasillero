@@ -179,7 +179,8 @@
     "group": "main",
     "number": "12",
     "word": "Tina",
-    "description": "Bañera blanca."
+    "description": "Bañera blanca.",
+    "image": "images/main-12.webp"
   },
   {
     "id": "main-13",
