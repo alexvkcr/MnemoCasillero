@@ -203,7 +203,8 @@
     "group": "main",
     "number": "15",
     "word": "Tela",
-    "description": "Rulo de tela."
+    "description": "Rulo de tela.",
+    "image": "images/main-15.webp"
   },
   {
     "id": "main-16",
