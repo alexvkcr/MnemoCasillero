@@ -187,7 +187,8 @@
     "group": "main",
     "number": "13",
     "word": "Átomo",
-    "description": "Núcleo con partículas girando alrededor."
+    "description": "Núcleo con partículas girando alrededor.",
+    "image": "images/main-13.webp"
   },
   {
     "id": "main-14",
