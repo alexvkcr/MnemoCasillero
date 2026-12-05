@@ -218,8 +218,9 @@
     "id": "main-17",
     "group": "main",
     "number": "17",
-    "word": "Tufo",
-    "description": "Humo verde pestoso."
+    "word": "Taifa",
+    "description": "Rey taifa medieval con turbante ornamentado, barba negra y cimitarra desemvainada, inspirado en Al-Mutámid de Sevilla.",
+    "image": "images/main-17.webp"
   },
   {
     "id": "main-18",
