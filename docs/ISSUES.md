@@ -1,4 +1,4 @@
-# Imágenes mediante GitHub Issues
+# Cambios del casillero mediante GitHub Issues
 
 Sistema inspirado en MnemoFlux. La imagen es opcional; la web muestra la descripción si no existe.
 
@@ -22,4 +22,12 @@ Para una issue creada por el propietario, se puede usar un blob binario de Git d
 {"schema":1,"changes":[{"id":"main-28","operation":"patch","image":"remove"}]}
 ```
 
-Hasta 20 cambios por issue, IDs distintos. El flujo solo permite modificar imágenes, no palabras, descripciones ni IDs. No incluir datos privados ni imágenes sin derechos de uso. El método directo mediante commit también es válido si se actualiza el catálogo y el WebP juntos.
+## Modificar una asociación (texto)
+
+```json
+{"schema":1,"changes":[{"id":"main-22","operation":"patch","description":"Nueva descripción"}]}
+```
+
+Campos opcionales: `word` y `description` (cadenas no vacías), `image` (`set` o `remove`) y `imageBlobSha` (solo con `image: set`, para el propietario). Se puede modificar únicamente el texto, únicamente la imagen o ambos en un mismo cambio. Omitir los campos que no se quieran cambiar; no adjuntar imagen para un cambio exclusivamente textual. Los IDs, números y grupos son inmutables. Una actualización de texto idéntica no crea un commit ni despliega de nuevo. Se mantienen los requisitos de autorización existentes.
+
+Hasta 20 cambios por issue, IDs distintos. No incluir datos privados ni imágenes sin derechos de uso. El método directo mediante commit también es válido si se actualiza el catálogo y el WebP juntos.

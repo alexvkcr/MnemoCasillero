@@ -2,7 +2,7 @@
 
 Entrenador personal de visualización del casillero mental Campayo. 111 casillas de la versión consolidada del 27 de noviembre de 2026. Practica 0–9, 00–100 o todos, con número y palabra siempre visibles, orden aleatorio sin repeticiones por ronda, revelado opcional y avance libre. No hay estadísticas ni almacenamiento de progreso.
 
-[Web](https://alexvkcr.github.io/MnemoCasillero/) · [Proponer imágenes](docs/ISSUES.md)
+[Web](https://alexvkcr.github.io/MnemoCasillero/) · [Proponer cambios de asociaciones](docs/ISSUES.md)
 
 ## Desarrollo
 
