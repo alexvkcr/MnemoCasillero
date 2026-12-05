@@ -243,7 +243,8 @@
     "group": "main",
     "number": "20",
     "word": "Noria",
-    "description": "Noria en movimiento."
+    "description": "Noria en movimiento.",
+    "image": "images/main-20.webp"
   },
   {
     "id": "main-21",
