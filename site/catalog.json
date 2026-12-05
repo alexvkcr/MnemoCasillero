@@ -235,7 +235,8 @@
     "group": "main",
     "number": "19",
     "word": "Tubo",
-    "description": "Tubo de PVC o manguera."
+    "description": "Tubo de PVC o manguera.",
+    "image": "images/main-19.webp"
   },
   {
     "id": "main-20",
