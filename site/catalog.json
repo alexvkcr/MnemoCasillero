@@ -226,7 +226,8 @@
     "group": "main",
     "number": "18",
     "word": "Techo",
-    "description": "Lámpara del salón."
+    "description": "Lámpara del salón.",
+    "image": "images/main-18.webp"
   },
   {
     "id": "main-19",
