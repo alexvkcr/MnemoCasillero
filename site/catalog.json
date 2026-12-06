@@ -275,7 +275,8 @@
     "group": "main",
     "number": "24",
     "word": "Inca",
-    "description": "Inca narizón con gran tocado de plumas y túnica roja."
+    "description": "Inca narizón con gran tocado de plumas y túnica roja.",
+    "image": "images/main-24.webp"
   },
   {
     "id": "main-25",
