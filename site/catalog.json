@@ -283,7 +283,8 @@
     "group": "main",
     "number": "25",
     "word": "Nilo",
-    "description": "Estoy en un barco navegando por el Nilo, con montañas a la izquierda y unos árboles a la derecha, detrás de los cuales el río gira a la derecha."
+    "description": "Estoy en un barco navegando por el Nilo, con montañas a la izquierda y unos árboles a la derecha, detrás de los cuales el río gira a la derecha.",
+    "image": "images/main-25.webp"
   },
   {
     "id": "main-26",
