@@ -267,7 +267,8 @@
     "group": "main",
     "number": "23",
     "word": "Nemo",
-    "description": "Capitán de barco con sombrero y catalejo."
+    "description": "Capitán de barco con sombrero y catalejo.",
+    "image": "images/main-23.webp"
   },
   {
     "id": "main-24",
