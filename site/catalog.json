@@ -355,7 +355,8 @@
     "group": "main",
     "number": "34",
     "word": "Hamaca",
-    "description": "Hamaca de casa o entre árboles."
+    "description": "Hamaca de casa o entre árboles.",
+    "image": "images/main-34.webp"
   },
   {
     "id": "main-35",
