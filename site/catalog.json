@@ -347,7 +347,8 @@
     "group": "main",
     "number": "33",
     "word": "Momia",
-    "description": "Persona envuelta en vendas o sarcófago."
+    "description": "Persona envuelta en vendas o sarcófago.",
+    "image": "images/main-33.webp"
   },
   {
     "id": "main-34",
