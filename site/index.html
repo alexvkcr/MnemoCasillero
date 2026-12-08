@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#14101e"><title>MnemoCasillero</title><link rel="stylesheet" href="./styles.css?v=2"><script type="module" src="./app.mjs?v=2"></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#14101e"><title>MnemoCasillero</title><link rel="stylesheet" href="./styles.css?v=2"><script type="module" src="./app.mjs?v=3"></script></head>
 <body><main class="shell"><header><p class="eyebrow">ENTRENAMIENTO MENTAL</p><h1>MnemoCasillero</h1><p class="subtitle">Visualiza la asociación antes de avanzar.</p></header>
 <nav class="view-nav" aria-label="Secciones"><button type="button" id="practiceTab" aria-pressed="true" aria-controls="practiceView">Practicar</button><button type="button" id="reviewTab" aria-pressed="false" aria-controls="reviewView">Repasar casillero</button></nav>
 <div id="practiceView" class="view">
 <fieldset class="modes"><legend class="sr-only">Casillero a practicar</legend><label><input type="radio" name="mode" value="single"><span>0–9</span></label><label><input type="radio" name="mode" value="main"><span>00–100</span></label><label><input type="radio" name="mode" value="all" checked><span>Todos</span></label></fieldset>
-<section class="card" aria-label="Casilla actual"><div class="prompt" aria-live="polite" aria-atomic="true"><p id="number" class="number">—</p><h2 id="word">Cargando…</h2></div>
+<section class="card" aria-label="Casilla actual"><div class="prompt" aria-live="polite" aria-atomic="true"><p id="number" class="number">—</p><h2 id="word" hidden></h2></div>
 <div id="revealPanel" class="reveal" hidden><p id="description"></p><img id="image" alt="" hidden><p id="imageStatus" class="image-status" hidden></p></div>
-<button type="button" id="reveal" class="secondary" aria-controls="revealPanel" aria-expanded="false" disabled>Revelar imagen</button>
+<button type="button" id="reveal" class="secondary" aria-controls="word revealPanel" aria-expanded="false" disabled>Revelar</button>
 </section><button type="button" id="next" class="primary" disabled>Ya lo he visualizado</button></div>
 <section id="reviewView" class="view" aria-label="Repasar casillero" hidden>
 <fieldset class="modes"><legend class="sr-only">Casillero a repasar</legend><label><input type="radio" name="reviewMode" value="single"><span>0–9</span></label><label><input type="radio" name="reviewMode" value="main"><span>00–100</span></label><label><input type="radio" name="reviewMode" value="all" checked><span>Todos</span></label></fieldset>
