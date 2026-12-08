@@ -339,7 +339,8 @@
     "group": "main",
     "number": "32",
     "word": "Mono",
-    "description": "Gorila o chimpancé."
+    "description": "Gorila o chimpancé.",
+    "image": "images/main-32.webp"
   },
   {
     "id": "main-33",
