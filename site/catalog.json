@@ -331,7 +331,8 @@
     "group": "main",
     "number": "31",
     "word": "Moto",
-    "description": "Moto de motocross."
+    "description": "Moto de motocross.",
+    "image": "images/main-31.webp"
   },
   {
     "id": "main-32",
