@@ -387,7 +387,8 @@
     "group": "main",
     "number": "38",
     "word": "Mecha",
-    "description": "Petardo con mecha."
+    "description": "Petardo con mecha.",
+    "image": "images/main-38.webp"
   },
   {
     "id": "main-39",
