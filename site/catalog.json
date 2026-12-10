@@ -427,7 +427,8 @@
     "group": "main",
     "number": "43",
     "word": "Cama",
-    "description": "Mi cama de barrotes blancos."
+    "description": "Mi cama de barrotes blancos.",
+    "image": "images/main-43.webp"
   },
   {
     "id": "main-44",
