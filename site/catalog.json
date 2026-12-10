@@ -411,7 +411,8 @@
     "group": "main",
     "number": "41",
     "word": "Cohete",
-    "description": "Cohete espacial."
+    "description": "Cohete espacial.",
+    "image": "images/main-41.webp"
   },
   {
     "id": "main-42",
