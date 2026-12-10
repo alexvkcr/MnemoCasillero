@@ -419,7 +419,8 @@
     "group": "main",
     "number": "42",
     "word": "Cono",
-    "description": "Cono naranja."
+    "description": "Cono naranja.",
+    "image": "images/main-42.webp"
   },
   {
     "id": "main-43",
