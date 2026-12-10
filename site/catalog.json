@@ -403,7 +403,8 @@
     "group": "main",
     "number": "40",
     "word": "Coro",
-    "description": "Coro cantando música gregoriana."
+    "description": "Coro cantando música gregoriana.",
+    "image": "images/main-40.webp"
   },
   {
     "id": "main-41",
