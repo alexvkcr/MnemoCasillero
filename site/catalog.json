@@ -379,7 +379,8 @@
     "group": "main",
     "number": "37",
     "word": "Mafia",
-    "description": "Mafioso con sombrero, corbata y gabardina."
+    "description": "Mafioso con sombrero, corbata y gabardina.",
+    "image": "images/main-37.webp"
   },
   {
     "id": "main-38",
