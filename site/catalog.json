@@ -395,7 +395,8 @@
     "group": "main",
     "number": "39",
     "word": "Ameba",
-    "description": "Ameba grande y viscosa."
+    "description": "Ameba grande y viscosa.",
+    "image": "images/main-39.webp"
   },
   {
     "id": "main-40",
