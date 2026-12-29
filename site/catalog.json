@@ -467,7 +467,8 @@
     "group": "main",
     "number": "48",
     "word": "Coche",
-    "description": "Mi Kia Stonic gris con techo amarillo."
+    "description": "Mi Kia Stonic gris con techo amarillo.",
+    "image": "images/main-48.webp"
   },
   {
     "id": "main-49",
