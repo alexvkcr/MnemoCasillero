@@ -491,7 +491,8 @@
     "group": "main",
     "number": "51",
     "word": "Lata",
-    "description": "Lata de sardinas."
+    "description": "Lata de conservas cilíndrica con etiqueta de color.",
+    "image": "images/main-51.webp"
   },
   {
     "id": "main-52",
